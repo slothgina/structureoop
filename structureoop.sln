@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "structureoop", "structureoop.csproj", "{52E05884-C51D-C538-9426-2F060A31A7EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52E05884-C51D-C538-9426-2F060A31A7EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52E05884-C51D-C538-9426-2F060A31A7EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52E05884-C51D-C538-9426-2F060A31A7EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52E05884-C51D-C538-9426-2F060A31A7EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {55D06EDD-79BF-4DFB-8BC3-1FA0BB15803C}
+	EndGlobalSection
+EndGlobal
